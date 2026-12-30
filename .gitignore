@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+registration/data/
+.pio/
+.vscode/
+.DS_Store
